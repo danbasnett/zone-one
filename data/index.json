@@ -1,0 +1,90 @@
+{
+  "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london.html",
+  "license": "https://www.openstreetmap.org/copyright",
+  "areas": [
+    {
+      "id": 0,
+      "name": "Covent Garden & Strand",
+      "streets": 253,
+      "ways": 1219
+    },
+    {
+      "id": 1,
+      "name": "Soho & Chinatown",
+      "streets": 313,
+      "ways": 1468
+    },
+    {
+      "id": 2,
+      "name": "Holborn & Bloomsbury",
+      "streets": 338,
+      "ways": 1880
+    },
+    {
+      "id": 3,
+      "name": "Westminster & St James\u2019s",
+      "streets": 367,
+      "ways": 1628
+    },
+    {
+      "id": 4,
+      "name": "Mayfair & Marylebone",
+      "streets": 447,
+      "ways": 2199
+    },
+    {
+      "id": 5,
+      "name": "Fitzrovia & Euston",
+      "streets": 318,
+      "ways": 2234
+    },
+    {
+      "id": 6,
+      "name": "King\u2019s Cross & Clerkenwell",
+      "streets": 575,
+      "ways": 3062
+    },
+    {
+      "id": 7,
+      "name": "City of London",
+      "streets": 839,
+      "ways": 4490
+    },
+    {
+      "id": 8,
+      "name": "Shoreditch & Aldgate",
+      "streets": 576,
+      "ways": 2747
+    },
+    {
+      "id": 9,
+      "name": "South Bank & Waterloo",
+      "streets": 290,
+      "ways": 1969
+    },
+    {
+      "id": 10,
+      "name": "London Bridge & Borough",
+      "streets": 505,
+      "ways": 2603
+    },
+    {
+      "id": 11,
+      "name": "Victoria & Pimlico",
+      "streets": 379,
+      "ways": 2049
+    },
+    {
+      "id": 12,
+      "name": "Kensington & Knightsbridge",
+      "streets": 496,
+      "ways": 1780
+    },
+    {
+      "id": 13,
+      "name": "Paddington & Bayswater",
+      "streets": 473,
+      "ways": 2564
+    }
+  ]
+}
